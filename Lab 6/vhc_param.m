@@ -7,7 +7,7 @@ wr.disable = 0;
 % Mode
 wr.mode = 0;
 % forward angle [deg]
-wr.fwd_deg = 15;
+wr.fwd_deg = 10;
 % distance marin [mm]
 wr.dist_mar = 100;
 wr.curWP = 1;
@@ -52,7 +52,7 @@ t2.dangle_old = 0;
 t2.espd_old = 0;
 t2.espd_cum = 0;
 t2.pos = [0 0];
-t2.pos_old = [0 0 0];
+t2.pos_old = [0 0];
 
 t2.pgain_h = 0;
 t2.igain_h = 0;
